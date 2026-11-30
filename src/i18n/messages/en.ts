@@ -173,6 +173,7 @@ const en = {
   footer: {
     location: 'Córdoba, Argentina',
     backToTop: 'Back to top',
+    legal: 'Facundo Bisio - Desarrollo de Software. Owner: Facundo Matías Bisio Griffa (registered sole trader, Argentina).',
   },
   notFound: {
     title: 'This page does not exist',

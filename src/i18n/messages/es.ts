@@ -180,6 +180,7 @@ const es: Messages = {
   footer: {
     location: 'Córdoba, Argentina',
     backToTop: 'Volver arriba',
+    legal: 'Facundo Bisio - Desarrollo de Software. Titular: Facundo Matías Bisio Griffa (monotributista).',
   },
   notFound: {
     title: 'Esta página no existe',

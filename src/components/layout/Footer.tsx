@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl'
 import { ArrowUpIcon } from 'lucide-react'
 import { Container } from '@/components/sections/Section'
+import { SITE } from '@/content/site'
 
 export function Footer() {
   const t = useTranslations('footer')
@@ -19,6 +20,10 @@ export function Footer() {
           {t('backToTop')}
           <ArrowUpIcon aria-hidden="true" className="size-4" />
         </a>
+        {/* Titular legal: lo pide la verificación del negocio en Meta */}
+        <p className="basis-full text-sm text-muted-foreground">
+          {t('legal')} {SITE.email} · {SITE.phone}
+        </p>
       </Container>
     </footer>
   )

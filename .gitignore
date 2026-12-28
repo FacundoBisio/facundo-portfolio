@@ -12,7 +12,8 @@ dist
 dist-ssr
 *.local
 .next
-.claude
+.claude/*
+!.claude/settings.json
 
 # Editor directories and files
 .vscode/*
@@ -27,3 +28,4 @@ dist-ssr
 
 # TypeScript incremental build info
 tsconfig.tsbuildinfo
+next-env.d.ts

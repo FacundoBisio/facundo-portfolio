@@ -6,7 +6,7 @@ Desarrollador full-stack orientado a producto, con 2+ años construyendo product
 
 ## Stack del sitio
 
-Next.js 15 (App Router) · React 19 · TypeScript estricto · Tailwind CSS v4 · shadcn/ui (Base UI) · next-intl · Motion.
+Next.js 16 (App Router) · React 19 · TypeScript estricto · Tailwind CSS v4 · shadcn/ui (Base UI) · next-intl · Motion.
 
 - Copy: `src/i18n/messages/{en,es}.ts`. Proyectos y casos de estudio: `src/content/projects.ts`. Stack: `src/content/stack.ts`. Datos de contacto y CV: `src/content/site.ts`.
 - Diseño: `DESIGN.md` (tokens en `src/app/globals.css`). Producto y audiencia: `PRODUCT.md`.

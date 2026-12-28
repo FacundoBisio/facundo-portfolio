@@ -86,6 +86,8 @@ export default async function LocaleLayout({
       lang={locale}
       // data-theme is set by THEME_SCRIPT before hydration.
       suppressHydrationWarning
+      // Next 16 needs this to jump, not smooth-scroll, on route changes (globals.css sets scroll-behavior: smooth).
+      data-scroll-behavior="smooth"
       className={`${manrope.variable} ${dmMono.variable}`}
     >
       <head>

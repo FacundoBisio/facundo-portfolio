@@ -63,7 +63,7 @@ What a neighbouring portfolio could not truthfully copy:
 
 **Technical constraints**
 
-- Next.js 15 (App Router), React 19, TypeScript strict with no `any`, Tailwind CSS v4. No framework migration without a concrete technical reason.
+- Next.js 16 (App Router), React 19, TypeScript strict with no `any`, Tailwind CSS v4. No framework migration without a concrete technical reason.
 - Motion animates only `transform` and `opacity`, respects `prefers-reduced-motion`, and never blocks the first paint of the hero.
 - Targets: Lighthouse mobile ≥ 90 Performance and ≥ 95 Accessibility, Best Practices and SEO. Reviewed at 375, 768, 1280 and 1920 px.
 
